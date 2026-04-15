@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HisfIA - Automatiza tu negocio o quédate atrás</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar animate-fade">
+        <a href="#" class="nav-brand">
+            <img src="logo.jpeg" alt="HisfIA Logo">
+        </a>
+        <div class="nav-links">
+            <a href="#demos" class="nav-link hidden-mobile">Demos</a>
+            <a href="#process" class="nav-link hidden-mobile">Proceso</a>
+            <a href="#contact" class="btn btn-outline">Agendar llamada</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero section">
+        <div class="hero-content animate-slide-up">
+            <div class="badge">Automatización Next-Gen</div>
+            <h1 class="hero-title">Automatiza tu negocio<br><span class="text-muted">o quédate atrás.</span></h1>
+            <p class="hero-subtitle">Construimos sistemas de Inteligencia Artificial que reemplazan procesos manuales y
+                escalan tus operaciones de forma exponencial.</p>
+            <div class="hero-ctas">
+                <a href="#demos" class="btn btn-primary">Ver demos en vivo</a>
+                <a href="#contact" class="btn btn-outline">Agendar llamada</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Problem Section -->
+    <section class="problem section narrow">
+        <div class="problem-content animate-slide-up">
+            <h2 class="section-title">El trabajo manual frena tu crecimiento.</h2>
+            <p class="section-large-text">Tu equipo desperdicia miles de horas en tareas repetitivas. Es hora de
+                implementar sistemas que no duermen, no se quejan y operan sin margen de error.</p>
+        </div>
+    </section>
+
+    <!-- Solution Section -->
+    <section class="solution section" id="solution">
+        <div class="container animate-slide-up">
+            <div class="section-header">
+                <h2 class="section-title">Diseñamos arquitecturas que operan 24/7.</h2>
+            </div>
+            <div class="grid solution-grid">
+                <div class="feature-card">
+                    <h3>Agentes Inteligentes</h3>
+                    <p class="text-muted">Sistemas entrenados con tu documentación corporativa para resolver operaciones
+                        y soporte técnico impecablemente.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Automatización de Flujos</h3>
+                    <p class="text-muted">Conectamos tus ecosistemas de software para que la información accione sin
+                        fricción ni intervención humana.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Sistemas de Captación</h3>
+                    <p class="text-muted">Embudos ininterrumpidos que interactúan con tus clientes, evalúan el trato y
+                        agendan videollamadas automáticamente.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Integraciones CRM</h3>
+                    <p class="text-muted">Enriquecimiento de datos corporativos completamente autónomo para que tu
+                        equipo comercial enfoque toda su energía en cerrar.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Demos Section -->
+    <section class="demos section" id="demos">
+        <div class="container animate-slide-up">
+            <div class="section-header align-left">
+                <h2 class="section-title">Vive la experiencia pura de nuestros sistemas.</h2>
+                <p class="hero-subtitle">Interactúa de primera mano con modelos funcionales de IA a continuación.</p>
+            </div>
+
+            <div class="demo-wrapper">
+                <!-- Demo 1: Phone Agent -->
+                <div class="demo-card" id="demo-phone">
+                    <div class="demo-header">
+                        <div class="demo-status">
+                            <span class="status-dot"></span> Demo en vivo disponible
+                        </div>
+                        <h3>Agente Telefónico de IA</h3>
+                        <p class="text-muted">Inicia una simulación de nuestro agente atendiendo una llamada técnica,
+                            superando barreras del cliente y agendando la cita con latencia ultra-baja.</p>
+                    </div>
+                    <div class="demo-interactive">
+                        <div class="phone-ui">
+                            <div class="phone-avatar glow-accent">IA</div>
+                            <div class="phone-status" id="phone-status-text">Listo para llamar</div>
+                            <div class="phone-timer hidden" id="phone-timer">00:00</div>
+                            <button class="btn btn-primary demo-btn" id="btn-phone-call">Llamar ahora</button>
+                            <button class="btn btn-outline demo-btn hidden" id="btn-phone-end">Finalizar
+                                llamada</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Demo 2: WhatsApp AI -->
+                <div class="demo-card" id="demo-whatsapp">
+                    <div class="demo-header">
+                        <h3>Asistente en WhatsApp</h3>
+                        <p class="text-muted">Un bucle conversacional programado para diagnosticar la consulta y
+                            pre-calificar a tu lead instantáneamente en la nube de WhatsApp.</p>
+                    </div>
+                    <div class="demo-interactive">
+                        <div class="chat-ui">
+                            <div class="chat-window" id="whatsapp-window">
+                                <div class="chat-message bot">¡Hola! ¿Con qué podemos ayudarte para optimizar tus
+                                    procesos hoy?</div>
+                            </div>
+                            <div class="chat-controls" id="whatsapp-controls">
+                                <button class="btn btn-primary demo-btn w-full" id="btn-wa-start">Iniciar chat</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Demo 3: Lead Qualification Bot -->
+                <div class="demo-card" id="demo-bot">
+                    <div class="demo-header">
+                        <h3>Bot Calificador de Leads</h3>
+                        <p class="text-muted">Lógica y filtrado en tiempo real impulsado por IA. Etiqueta o descarta al
+                            usuario analizando la semántica y volumen de su industria.</p>
+                    </div>
+                    <div class="demo-interactive">
+                        <div class="bot-ui">
+                            <div class="bot-screen" id="bot-screen-1">
+                                <h4>Clasifica un flujo</h4>
+                                <p class="text-muted mb-4">Manda un registro de prueba y visualiza cómo la red encamina
+                                    la decisión.</p>
+                                <input type="text" id="bot-input" class="input-field"
+                                    placeholder="Ej: SaaS corporativo, 80 empleados">
+                                <button class="btn btn-primary demo-btn mt-2" id="btn-bot-test">Probar motor</button>
+                            </div>
+                            <div class="bot-screen hidden" id="bot-screen-2">
+                                <div class="bot-spinner"></div>
+                                <p>Evaluando contexto del prospecto...</p>
+                            </div>
+                            <div class="bot-screen hidden" id="bot-screen-3">
+                                <h4>Decisión Final</h4>
+                                <div class="badge success mb-2">Completamente Calificado</div>
+                                <p class="text-muted">La oportunidad fue escalada con tu Consultor Senior asignado.</p>
+                                <button class="btn btn-outline demo-btn mt-2" id="btn-bot-reset">Reiniciar
+                                    flujo</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Demo 4: Email Automation -->
+                <div class="demo-card" id="demo-email">
+                    <div class="demo-header">
+                        <h3>Orquestación de Email</h3>
+                        <p class="text-muted">Demostración visual del enrutado condicional donde el sistema prepara,
+                            lanza y trackea iteraciones de campañas basándose en la actividad del lector.</p>
+                    </div>
+                    <div class="demo-interactive">
+                        <div class="email-ui" id="email-flow-container">
+                            <div class="flow-step">
+                                <div class="step-icon">1</div>
+                                <div class="step-text">Trigger recibido</div>
+                            </div>
+                            <div class="flow-connector"></div>
+                            <div class="flow-step pending">
+                                <div class="step-icon">2</div>
+                                <div class="step-text">Generando copy personalizado</div>
+                            </div>
+                            <div class="flow-connector"></div>
+                            <div class="flow-step pending">
+                                <div class="step-icon">3</div>
+                                <div class="step-text">Despliegue y rastreo de APIS</div>
+                            </div>
+                        </div>
+                        <button class="btn btn-primary demo-btn mt-4" id="btn-email-trigger">Activar secuencia</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Case Studies Section -->
+    <section class="case-studies section" id="cases">
+        <div class="container animate-slide-up">
+            <h2 class="section-title">Métricas brutas.</h2>
+            <div class="grid stats-grid mt-8">
+                <div class="stat-card">
+                    <div class="stat-number">120+</div>
+                    <div class="stat-desc">Horas recobradas al mes</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">35%</div>
+                    <div class="stat-desc">Crecimiento en leads puros</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">0.2s</div>
+                    <div class="stat-desc">Latencia promedio de IA</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">24/7</div>
+                    <div class="stat-desc">Cobertura y control</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="process section narrow" id="process">
+        <div class="animate-slide-up">
+            <h2 class="section-title mb-8">Nuestra metodología.</h2>
+            <div class="process-steps">
+                <div class="process-step">
+                    <div class="step-num">01.</div>
+                    <div class="step-content">
+                        <h3>Auditar</h3>
+                        <p class="text-muted">Procesamos el diagrama de tus embudos e infraestructura buscando aquellos
+                            clústeres con alto margen para eliminar la manualidad.</p>
+                    </div>
+                </div>
+                <div class="process-step">
+                    <div class="step-num">02.</div>
+                    <div class="step-content">
+                        <h3>Desarrollo</h3>
+                        <p class="text-muted">Arquitectura robusta del sistema, entrenando y ajustando los sub-modelos
+                            de lenguaje a las peculiaridades de tus requerimientos operativos.</p>
+                    </div>
+                </div>
+                <div class="process-step">
+                    <div class="step-num">03.</div>
+                    <div class="step-content">
+                        <h3>Despliegue</h3>
+                        <p class="text-muted">Ponemos el modelo a producción. Medición de eficiencia de datos,
+                            supervisión de nodos para sostener escalabilidad sin esfuerzo humano.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA -->
+    <footer class="final-cta section" id="contact">
+        <div class="container animate-fade">
+            <h2 class="huge-title">Abandona la ejecución manual.</h2>
+            <p class="hero-subtitle mb-8">El mercado es devorado por quienes optan por la automatización.</p>
+            <button class="btn btn-large">Automatizar mi negocio</button>
+            <div class="footer-bottom mt-16 text-muted">
+                <p>&copy; 2026 HisfIA - Inteligencia y Automatización. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+    <script src="js/demos.js"></script>
+</body>
+
+</html>
